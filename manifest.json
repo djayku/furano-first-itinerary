@@ -1,0 +1,16 @@
+{
+  "name": "Furano-First Plan — Taipei & Hokkaido 2027",
+  "short_name": "Furano-First",
+  "description": "Family travel itinerary for Hong Kong to Taipei and Hokkaido (March 27 – April 4, 2027)",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F5F7F9",
+  "theme_color": "#1D5B4C",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Furano-First Plan — Taipei &amp; Hokkaido Family Itinerary (2027)</title>
+  <meta name="description" content="Mobile-friendly family travel itinerary for 2 adults and 3 kids (ages 11, 8, 6) from Hong Kong to Taipei and Hokkaido, March 27 – April 4, 2027." />
+  <meta name="theme-color" content="#1D5B4C" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Furano-First" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-top-row">
+        <span class="trip-badge">March 27 – April 4, 2027</span>
+        <span class="family-pill">2 Adults + 3 Kids (11, 8, 6)</span>
+      </div>
+      <h1>Furano-First Plan</h1>
+      <p class="hero-subtitle">
+        A relaxed 9-day spring family itinerary from Hong Kong through Taipei to Furano &amp; Sapporo—built for 3 ski days, 3 onsens, zero-ski wife highlights, 7-seater minivan logistics, and generous kid buffers.
+      </p>
+
+      <div class="route-strip" aria-label="Trip route">
+        <span class="route-node">HKG</span>
+        <span class="route-arrow" aria-hidden="true">→</span>
+        <span class="route-node route-tpe">Taipei (1N)</span>
+        <span class="route-arrow" aria-hidden="true">→</span>
+        <span class="route-node route-furano">Furano (5N)</span>
+        <span class="route-arrow" aria-hidden="true">→</span>
+        <span class="route-node route-sapporo">Sapporo (2N)</span>
+        <span class="route-arrow" aria-hidden="true">→</span>
+        <span class="route-node">HKG</span>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="metric-box">
+          <span class="metric-value">9 Days</span>
+          <span class="metric-label">8 nights total</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-value">3 Ski Days</span>
+          <span class="metric-label">Kids ≤12 ski free</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-value">~HK$1,600</span>
+          <span class="metric-label">Target lodging/night</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-value">2h 45m+</span>
+          <span class="metric-label">CTS departure buffer</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="Itinerary filters and quick sections">
+    <div class="container nav-inner">
+      <div class="filter-bar" role="tablist" aria-label="Filter itinerary">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" data-filter="furano" role="tab" aria-selected="false">Furano &amp; Ski</button>
+        <button class="filter-btn" data-filter="sapporo" role="tab" aria-selected="false">Sapporo &amp; Outlet</button>
+        <button class="filter-btn" data-filter="taipei" role="tab" aria-selected="false">Taipei Stopover</button>
+        <button class="filter-btn" data-filter="parking" role="tab" aria-selected="false">Parking &amp; Transit</button>
+      </div>
+      <div class="quick-jumps">
+        <a href="#itinerary-section" class="jump-link">Days</a>
+        <a href="#parking-guide" class="jump-link">Parking Guide</a>
+        <a href="#checklist-section" class="jump-link">Checklist</a>
+        <a href="#budget-section" class="jump-link">Budget</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <!-- Active Filter Banner -->
+    <div id="filter-status" class="filter-status" aria-live="polite"></div>
+
+    <!-- Itinerary Section -->
+    <section id="itinerary-section" class="section-block" aria-labelledby="itinerary-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="itinerary-heading">Day-by-Day Visual Itinerary</h2>
+          <p class="section-desc">Real destination photos loaded dynamically with offline-safe illustrations, verified hours, kid notes, wife's non-skier plan, and Google Maps links.</p>
+        </div>
+        <div class="day-jump-pills" id="day-jump-pills" aria-label="Jump to day"></div>
+      </div>
+
+      <div id="itinerary-grid" class="itinerary-grid"></div>
+    </section>
+
+    <!-- Parking & Transit Guide Panel -->
+    <section id="parking-guide" class="section-block parking-panel" aria-labelledby="parking-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="parking-heading">Parking &amp; Transit Guide</h2>
+          <p class="section-desc">Essential 7-seater minivan rules in Sapporo, attraction parking breakdown, and Taipei Main Station Airport MRT connections.</p>
+        </div>
+        <span class="panel-tag">Minivan + MRT Playbook</span>
+      </div>
+
+      <div class="guide-grid">
+        <!-- Sapporo Hotel & Height Limit Warning -->
+        <article class="guide-card guide-card-warning">
+          <div class="guide-card-head">
+            <span class="guide-icon" aria-hidden="true">🚐</span>
+            <h3>Central Sapporo Hotel Parking &amp; Minivan Height Trap</h3>
+          </div>
+          <ul class="guide-list">
+            <li>
+              <strong>Why free hotel parking is rare in central Sapporo:</strong> Downtown land around Odori, Susukino, and Sapporo Station is dense and expensive. Almost all city hotels charge ¥1,200–¥2,500/night or partner with off-site lots.
+            </li>
+            <li>
+              <strong>Why Minn Sapporo has no free on-site parking:</strong> Aparthotel-style stays like Minn Sapporo operate without private ground garages and rely on nearby paid coin parking lots (<em>coin parking</em>). Always check overnight max-cap signs (e.g., 20:00–08:00 max ¥800–¥1,200) and pay attention to daytime hourly resets.
+            </li>
+            <li>
+              <strong>Why minivan height limits matter:</strong> Many central Sapporo hotel garages are <strong>mechanical parking towers (立体駐車場)</strong> with a strict <strong>1.55m height limit</strong> (and 1.85m width). A 7-seater minivan (Toyota Noah/Voxy, Nissan Serena, or Honda Stepwgn) is typically <strong>1.85m–1.92m tall</strong>—it will be turned away at mechanical towers. Always target flat open-air coin lots or ramp garages rated <strong>≥2.1m clearance</strong>.
+            </li>
+            <li>
+              <strong>Smart alternative:</strong> Properties like <em>Sapporo Park Hotel</em> (large flat outdoor lot, ~¥1,500–¥2,000/night) or flat coin lots near <em>UCHI Living Stay Nakajima Park</em> avoid mechanical tower stress completely.
+            </li>
+          </ul>
+        </article>
+
+        <!-- Taipei Main Station Hub -->
+        <article class="guide-card guide-card-taipei">
+          <div class="guide-card-head">
+            <span class="guide-icon" aria-hidden="true">🚆</span>
+            <h3>Taipei Main Station &amp; Taoyuan Airport MRT Hub</h3>
+          </div>
+          <p class="guide-intro">
+            Staying right at Taipei Main Station (<strong>Cosmos Hotel Exit M3</strong> or <strong>Caesar Park Exit M6</strong>) lets a family of 5 with luggage ride directly from TPE Terminal 2 with zero transfers.
+          </p>
+          <div class="mrt-comparison">
+            <div class="mrt-pill">
+              <strong>Express Train (Purple)</strong>
+              <span>~35 mins · Non-stop to A1 Taipei Main</span>
+            </div>
+            <div class="mrt-pill">
+              <strong>Commuter Train (Blue)</strong>
+              <span>~50 mins · Stops at A9 Linkou Outlet</span>
+            </div>
+          </div>
+          <ul class="guide-list compact-list">
+            <li><strong>Taipei City Mall (Y-Zone):</strong> Directly connected underground to Taipei Main Station—great rain-proof backup with toy/gachapon shops for kids.</li>
+            <li><strong>Dihua Street:</strong> ~7 min taxi or 12 min walk via Beimen for historic shophouses, dried mango, and tea.</li>
+            <li><strong>Taipei Ningxia Night Market:</strong> ~10 min taxi or 1 MRT stop (Zhongshan/Shuanglian); opens 17:00—go at 17:30 before peak crowds.</li>
+            <li><strong>Shi-men Ting (Ximending):</strong> Just 1 stop on the Blue Line (Bannan) for street snacks, sneakers, and claw machines.</li>
+            <li><strong>Mitsui Outlet Park Linkou:</strong> Direct ride on the Airport MRT Commuter train to <strong>A9 Linkou Station</strong> (walk 9 mins) if you ever want a Taipei outlet stop.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- 5 Sapporo Venues Parking Matrix -->
+      <div class="venue-parking-block">
+        <h3 class="sub-heading">Sapporo &amp; Outlet Venue Parking Breakdown (7-Seater Friendly)</h3>
+        <div class="venue-grid" id="venue-parking-grid"></div>
+      </div>
+    </section>
+
+    <!-- Checklist & Budget Section -->
+    <div class="tools-grid">
+      <!-- Pre-Trip Checklist -->
+      <section id="checklist-section" class="section-block tool-card" aria-labelledby="checklist-heading">
+        <div class="tool-header">
+          <div>
+            <h2 id="checklist-heading">Pre-Trip Checklist &amp; Buffers</h2>
+            <p class="section-desc">Saved automatically in your browser. Includes kid-safe airport &amp; car-return buffers.</p>
+          </div>
+          <div class="checklist-progress">
+            <span id="checklist-count">0 / 0</span>
+            <div class="progress-track">
+              <div id="checklist-bar" class="progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="buffer-callout">
+          <strong>Generous Kid-Friendly Buffers Built In:</strong>
+          <ul>
+            <li><strong>Mar 28 (CTS Arrival):</strong> 15:00 land → 1h 30m buffer for immigration, bags, shuttle, child seats &amp; winter-tire check → 16:30 depart for Furano.</li>
+            <li><strong>Apr 4 (CTS Departure):</strong> Leave Sapporo 12:00 → refuel near CTS → return minivan at off-site depot by 13:00 → shuttle to International Terminal by 13:30 → <strong>2h 45m buffer</strong> before 16:15 EVA Air BR115.</li>
+          </ul>
+        </div>
+
+        <div id="checklist-groups" class="checklist-groups"></div>
+
+        <form id="add-checklist-form" class="inline-add-form">
+          <input type="text" id="new-checklist-input" placeholder="Add a custom checklist item..." aria-label="New checklist item" required />
+          <select id="new-checklist-cat" aria-label="Checklist category">
+            <option value="Documents & Flights">Documents &amp; Flights</option>
+            <option value="Car & Driving">Car &amp; Driving</option>
+            <option value="Ski & Kids">Ski &amp; Kids</option>
+            <option value="Bookings & Buffers">Bookings &amp; Buffers</option>
+          </select>
+          <button type="submit" class="btn-primary">Add</button>
+        </form>
+      </section>
+
+      <!-- HKD / JPY Budget Tracker -->
+      <section id="budget-section" class="section-block tool-card" aria-labelledby="budget-heading">
+        <div class="tool-header">
+          <div>
+            <h2 id="budget-heading">HKD / JPY Budget Tracker</h2>
+            <p class="section-desc">Lodging targeted at ~HK$1,600/night (8 nights = HK$12,800). Edit any line or rate live.</p>
+          </div>
+          <button type="button" id="reset-budget-btn" class="btn-ghost" title="Reset to default estimates">Reset defaults</button>
+        </div>
+
+        <div class="fx-bar">
+          <label for="fx-rate-input">Exchange rate: <strong>100 JPY =</strong></label>
+          <div class="fx-input-wrap">
+            <input type="number" id="fx-rate-input" step="0.05" min="3.00" max="8.00" value="5.15" />
+            <span>HKD</span>
+          </div>
+          <span class="fx-note">(1 HKD ≈ <span id="jpy-per-hkd">19.42</span> JPY)</span>
+        </div>
+
+        <div class="budget-totals">
+          <div class="total-box primary-total">
+            <span class="total-label">Estimated Total (HKD)</span>
+            <span class="total-num" id="total-hkd">HK$0</span>
+          </div>
+          <div class="total-box">
+            <span class="total-label">Equivalent in JPY</span>
+            <span class="total-num" id="total-jpy">¥0</span>
+          </div>
+          <div class="total-box">
+            <span class="total-label">Per Person (5)</span>
+            <span class="total-num" id="per-person-hkd">HK$0</span>
+          </div>
+        </div>
+
+        <div class="budget-bar-wrap" id="budget-breakdown-bar" aria-label="Budget breakdown by category"></div>
+
+        <div class="budget-table-wrap">
+          <table class="budget-table">
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Category</th>
+                <th class="num-col">HKD</th>
+                <th class="num-col">JPY</th>
+                <th class="act-col"></th>
+              </tr>
+            </thead>
+            <tbody id="budget-tbody"></tbody>
+          </table>
+        </div>
+
+        <form id="add-budget-form" class="inline-add-form budget-add-form">
+          <input type="text" id="budget-item-name" placeholder="Add expense (e.g. Onsen towel rental)" aria-label="Expense name" required />
+          <select id="budget-item-cat" aria-label="Expense category">
+            <option value="Lodging">Lodging</option>
+            <option value="Flights">Flights</option>
+            <option value="Car & Transit">Car &amp; Transit</option>
+            <option value="Ski & Activities">Ski &amp; Activities</option>
+            <option value="Food & Onsen">Food &amp; Onsen</option>
+            <option value="Shopping & Buffer">Shopping &amp; Buffer</option>
+          </select>
+          <input type="number" id="budget-item-amount" placeholder="Amount" min="0" step="10" aria-label="Amount" required />
+          <select id="budget-item-currency" aria-label="Currency">
+            <option value="HKD">HKD</option>
+            <option value="JPY">JPY</option>
+          </select>
+          <button type="submit" class="btn-primary">Add</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Furano-First Plan</strong> · Hong Kong → Taipei → Furano → Sapporo · March 27 – April 4, 2027</p>
+      <p class="footer-note">Photos fetched dynamically via Wikimedia Commons / Wikipedia REST API with built-in offline fallbacks. Verify seasonal hours &amp; restaurant holidays closer to departure.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
